@@ -1,0 +1,5 @@
+understandQ=input("Do you Understand This All so Far? ")
+stressQ=input("Are You Stressed with school so far? ")
+weekendQ=input("What plans do you have for the weekend? ")
+lunchQ=input("What do you want for lunch? ")
+print("neat.")
